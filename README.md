@@ -88,8 +88,8 @@ scripts/run_experiments.sh static
 ```
 
 Expansions and fronts are deterministic, times are not. The recorded times come from a virtual machine with two
-Intel Xeon cores and 7.8 GB of memory (GCC 13.3, `-O3 -march=native`); the study in `results/controlled` was timed
-on another machine.
+Intel Xeon cores and 7.8 GB of memory (GCC 13.3, `-O3 -march=native`); the runs in
+`results/controlled` and `results/new_queries` were timed on an Apple M5.
 
 Two things to know when comparing new runs with the recorded ones:
 
