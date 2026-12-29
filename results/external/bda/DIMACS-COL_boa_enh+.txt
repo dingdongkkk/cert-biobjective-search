@@ -1,0 +1,10 @@
+0 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.078197957 search_wall_s=0.274967289 total_wall_s=0.353165246 FRONTHASH boa n=1724 h=a7ac3c85a5c432ee 
+1 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.009027551 search_wall_s=0.001987409 total_wall_s=0.011014960 FRONTHASH boa n=35 h=f13d0d1391eaaa18 
+2 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.006138882 search_wall_s=0.001462543 total_wall_s=0.007601425 FRONTHASH boa n=8 h=fac69b13374ca2fa 
+3 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.078581712 search_wall_s=2.275341479 total_wall_s=2.353923191 FRONTHASH boa n=2656 h=dd5fc808082ff9c1 
+4 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.028028302 search_wall_s=0.002532632 total_wall_s=0.030560934 FRONTHASH boa n=28 h=7de4d22c47aabd07 
+5 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.013826428 search_wall_s=0.003259306 total_wall_s=0.017085734 FRONTHASH boa n=49 h=2cb377ecdf097009 
+6 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.044427741 search_wall_s=0.003046943 total_wall_s=0.047474684 FRONTHASH boa n=132 h=a6bc7b28e4926420 
+7 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.046524218 search_wall_s=0.002388928 total_wall_s=0.048913146 FRONTHASH boa n=19 h=7107b2097989697e 
+8 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.043517606 search_wall_s=0.004561756 total_wall_s=0.048079362 FRONTHASH boa n=125 h=98439f5c324d3309 
+9 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.063640996 search_wall_s=0.203129532 total_wall_s=0.266770528 FRONTHASH boa n=1132 h=0c0165e2471ae24a 

@@ -1,0 +1,4 @@
+inst,queries,same_expansions,build_time_full_over_truncated,expansions_local_over_all
+Grid100,50,1.0,1.3854617119231556,1.054079599718175
+Philadelphia-TR,50,1.0,1.234289419817977,1.0887331082859726
+Austin-TD,50,1.0,1.6547896727220497,1.0163672515764637

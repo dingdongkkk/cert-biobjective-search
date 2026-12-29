@@ -1,0 +1,1 @@
+[{"inst": "bench-grid-G36", "q": 0, "cfg": "boa", "maxrss_kb": 128532, "t": 0.834220826, "n": 378, "h": "c7175f2e4232cc25"}, {"inst": "bench-grid-G36", "q": 0, "cfg": "k16", "maxrss_kb": 171360, "t": 1.064205836, "n": 378, "h": "c7175f2e4232cc25"}, {"inst": "bench-grid-G36", "q": 0, "cfg": "k16d", "maxrss_kb": 183816, "t": 1.075663181, "n": 378, "h": "c7175f2e4232cc25"}]

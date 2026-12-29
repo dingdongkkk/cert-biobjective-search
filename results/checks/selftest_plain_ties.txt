@@ -1,0 +1,1 @@
+instances 100000 nonempty 77020 max_front 12 runs 18684800 failures 0

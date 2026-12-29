@@ -1,0 +1,225 @@
+0 | boa | 1 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.004687641 search_wall_s=0.001757720 total_wall_s=0.006445361 FRONTHASH boa n=22 h=7ee417d4d363bb56 
+0 | 8 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.031148513 search_wall_s=0.002308480 total_wall_s=0.033456993 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=172512 expanded=8275 generated=16905 pruned_cert=941 checks=16553 S1=23619 
+0 | 16 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.047840347 search_wall_s=0.002512902 total_wall_s=0.050353249 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=13 settled=279116 expanded=8089 generated=16430 pruned_cert=953 checks=18657 S1=23619 
+0 | 32 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.047297285 search_wall_s=0.002587125 total_wall_s=0.049884410 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=13 settled=279116 expanded=8089 generated=16430 pruned_cert=953 checks=18657 S1=23619 
+0 | 16 2 2 1 | 1 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.004721426 search_wall_s=0.001775608 total_wall_s=0.006497034 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=16 beta=2.000 tau=755808 switched=0 trees=0 settled=0 expanded=10242 generated=19405 pruned_cert=0 checks=0 S1=23619 
+0 | boa | 2 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.004654773 search_wall_s=0.001787393 total_wall_s=0.006442166 FRONTHASH boa n=22 h=7ee417d4d363bb56 
+0 | 8 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.031395333 search_wall_s=0.002230946 total_wall_s=0.033626279 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=172512 expanded=8275 generated=16905 pruned_cert=941 checks=16553 S1=23619 
+0 | 16 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.047624110 search_wall_s=0.002457146 total_wall_s=0.050081256 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=13 settled=279116 expanded=8089 generated=16430 pruned_cert=953 checks=18657 S1=23619 
+0 | 32 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.047931465 search_wall_s=0.002581707 total_wall_s=0.050513172 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=13 settled=279116 expanded=8089 generated=16430 pruned_cert=953 checks=18657 S1=23619 
+0 | 16 2 2 1 | 2 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.004620195 search_wall_s=0.001761558 total_wall_s=0.006381753 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=16 beta=2.000 tau=755808 switched=0 trees=0 settled=0 expanded=10242 generated=19405 pruned_cert=0 checks=0 S1=23619 
+0 | boa | 3 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.004579942 search_wall_s=0.001715677 total_wall_s=0.006295619 FRONTHASH boa n=22 h=7ee417d4d363bb56 
+0 | 8 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.031447687 search_wall_s=0.002316531 total_wall_s=0.033764218 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=172512 expanded=8275 generated=16905 pruned_cert=941 checks=16553 S1=23619 
+0 | 16 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.047597035 search_wall_s=0.002503614 total_wall_s=0.050100649 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=13 settled=279116 expanded=8089 generated=16430 pruned_cert=953 checks=18657 S1=23619 
+0 | 32 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.048168941 search_wall_s=0.002478564 total_wall_s=0.050647505 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=13 settled=279116 expanded=8089 generated=16430 pruned_cert=953 checks=18657 S1=23619 
+0 | 16 2 2 1 | 3 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.004711975 search_wall_s=0.001822138 total_wall_s=0.006534113 FRONTHASH cert n=22 h=7ee417d4d363bb56 CERTSTATS K=16 beta=2.000 tau=755808 switched=0 trees=0 settled=0 expanded=10242 generated=19405 pruned_cert=0 checks=0 S1=23619 
+1 | boa | 1 | target unreachable 
+1 | 8 0 2 1 | 1 | target unreachable 
+1 | 16 0 2 1 | 1 | target unreachable 
+1 | 32 0 2 1 | 1 | target unreachable 
+1 | 16 2 2 1 | 1 | target unreachable 
+1 | boa | 2 | target unreachable 
+1 | 8 0 2 1 | 2 | target unreachable 
+1 | 16 0 2 1 | 2 | target unreachable 
+1 | 32 0 2 1 | 2 | target unreachable 
+1 | 16 2 2 1 | 2 | target unreachable 
+1 | boa | 3 | target unreachable 
+1 | 8 0 2 1 | 3 | target unreachable 
+1 | 16 0 2 1 | 3 | target unreachable 
+1 | 32 0 2 1 | 3 | target unreachable 
+1 | 16 2 2 1 | 3 | target unreachable 
+2 | boa | 1 | target unreachable 
+2 | 8 0 2 1 | 1 | target unreachable 
+2 | 16 0 2 1 | 1 | target unreachable 
+2 | 32 0 2 1 | 1 | target unreachable 
+2 | 16 2 2 1 | 1 | target unreachable 
+2 | boa | 2 | target unreachable 
+2 | 8 0 2 1 | 2 | target unreachable 
+2 | 16 0 2 1 | 2 | target unreachable 
+2 | 32 0 2 1 | 2 | target unreachable 
+2 | 16 2 2 1 | 2 | target unreachable 
+2 | boa | 3 | target unreachable 
+2 | 8 0 2 1 | 3 | target unreachable 
+2 | 16 0 2 1 | 3 | target unreachable 
+2 | 32 0 2 1 | 3 | target unreachable 
+2 | 16 2 2 1 | 3 | target unreachable 
+3 | boa | 1 | target unreachable 
+3 | 8 0 2 1 | 1 | target unreachable 
+3 | 16 0 2 1 | 1 | target unreachable 
+3 | 32 0 2 1 | 1 | target unreachable 
+3 | 16 2 2 1 | 1 | target unreachable 
+3 | boa | 2 | target unreachable 
+3 | 8 0 2 1 | 2 | target unreachable 
+3 | 16 0 2 1 | 2 | target unreachable 
+3 | 32 0 2 1 | 2 | target unreachable 
+3 | 16 2 2 1 | 2 | target unreachable 
+3 | boa | 3 | target unreachable 
+3 | 8 0 2 1 | 3 | target unreachable 
+3 | 16 0 2 1 | 3 | target unreachable 
+3 | 32 0 2 1 | 3 | target unreachable 
+3 | 16 2 2 1 | 3 | target unreachable 
+4 | boa | 1 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.002349720 search_wall_s=0.001227919 total_wall_s=0.003577639 FRONTHASH boa n=5 h=23b74374749eb64f 
+4 | 8 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.006924964 search_wall_s=0.001418644 total_wall_s=0.008343608 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=3 settled=27823 expanded=2160 generated=3897 pruned_cert=125 checks=2311 S1=12858 
+4 | 16 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.006964417 search_wall_s=0.001327276 total_wall_s=0.008291693 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=3 settled=27823 expanded=2160 generated=3897 pruned_cert=125 checks=2311 S1=12858 
+4 | 32 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.006949593 search_wall_s=0.001278304 total_wall_s=0.008227897 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=3 settled=27823 expanded=2160 generated=3897 pruned_cert=125 checks=2311 S1=12858 
+4 | 16 2 2 1 | 1 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.002523572 search_wall_s=0.001194277 total_wall_s=0.003717849 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=16 beta=2.000 tau=411440 switched=0 trees=0 settled=0 expanded=2719 generated=4683 pruned_cert=0 checks=0 S1=12858 
+4 | boa | 2 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.002461455 search_wall_s=0.001216100 total_wall_s=0.003677555 FRONTHASH boa n=5 h=23b74374749eb64f 
+4 | 8 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.007024157 search_wall_s=0.001393515 total_wall_s=0.008417672 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=3 settled=27823 expanded=2160 generated=3897 pruned_cert=125 checks=2311 S1=12858 
+4 | 16 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.006893592 search_wall_s=0.001317486 total_wall_s=0.008211078 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=3 settled=27823 expanded=2160 generated=3897 pruned_cert=125 checks=2311 S1=12858 
+4 | 32 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.006890438 search_wall_s=0.001453781 total_wall_s=0.008344219 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=3 settled=27823 expanded=2160 generated=3897 pruned_cert=125 checks=2311 S1=12858 
+4 | 16 2 2 1 | 2 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.002602765 search_wall_s=0.001216966 total_wall_s=0.003819731 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=16 beta=2.000 tau=411440 switched=0 trees=0 settled=0 expanded=2719 generated=4683 pruned_cert=0 checks=0 S1=12858 
+4 | boa | 3 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.002549810 search_wall_s=0.001189256 total_wall_s=0.003739066 FRONTHASH boa n=5 h=23b74374749eb64f 
+4 | 8 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.007066807 search_wall_s=0.001259599 total_wall_s=0.008326406 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=3 settled=27823 expanded=2160 generated=3897 pruned_cert=125 checks=2311 S1=12858 
+4 | 16 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.006775125 search_wall_s=0.001358132 total_wall_s=0.008133257 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=3 settled=27823 expanded=2160 generated=3897 pruned_cert=125 checks=2311 S1=12858 
+4 | 32 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.006896282 search_wall_s=0.001423569 total_wall_s=0.008319851 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=3 settled=27823 expanded=2160 generated=3897 pruned_cert=125 checks=2311 S1=12858 
+4 | 16 2 2 1 | 3 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.002511300 search_wall_s=0.001206231 total_wall_s=0.003717531 FRONTHASH cert n=5 h=23b74374749eb64f CERTSTATS K=16 beta=2.000 tau=411440 switched=0 trees=0 settled=0 expanded=2719 generated=4683 pruned_cert=0 checks=0 S1=12858 
+5 | boa | 1 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.018806260 search_wall_s=0.153868352 total_wall_s=0.172674612 FRONTHASH boa n=238 h=1e581d1d6e0ede3c 
+5 | 8 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.114206310 search_wall_s=0.165064390 total_wall_s=0.279270700 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=833264 expanded=1183580 generated=2108512 pruned_cert=61148 checks=3545215 S1=104350 
+5 | 16 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.203559723 search_wall_s=0.155055059 total_wall_s=0.358614782 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=16 settled=1665316 expanded=978054 generated=1784374 pruned_cert=80929 checks=3738971 S1=104350 
+5 | 32 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.376021201 search_wall_s=0.175915726 total_wall_s=0.551936927 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=32 settled=3330550 expanded=932082 generated=1713365 pruned_cert=88581 checks=4677306 S1=104350 
+5 | 16 2 2 1 | 1 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.020196883 search_wall_s=0.155347955 total_wall_s=0.175544838 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=16 beta=2.000 tau=3339200 switched=0 trees=0 settled=0 expanded=1887346 generated=3272043 pruned_cert=0 checks=0 S1=104350 
+5 | boa | 2 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.019729486 search_wall_s=0.154769606 total_wall_s=0.174499092 FRONTHASH boa n=238 h=1e581d1d6e0ede3c 
+5 | 8 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.115491466 search_wall_s=0.165964201 total_wall_s=0.281455667 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=833264 expanded=1183580 generated=2108512 pruned_cert=61148 checks=3545215 S1=104350 
+5 | 16 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.210283805 search_wall_s=0.154533535 total_wall_s=0.364817340 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=16 settled=1665316 expanded=978054 generated=1784374 pruned_cert=80929 checks=3738971 S1=104350 
+5 | 32 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.414338205 search_wall_s=0.177580114 total_wall_s=0.591918319 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=32 settled=3330550 expanded=932082 generated=1713365 pruned_cert=88581 checks=4677306 S1=104350 
+5 | 16 2 2 1 | 2 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.019716792 search_wall_s=0.156513937 total_wall_s=0.176230729 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=16 beta=2.000 tau=3339200 switched=0 trees=0 settled=0 expanded=1887346 generated=3272043 pruned_cert=0 checks=0 S1=104350 
+5 | boa | 3 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.019895266 search_wall_s=0.156265761 total_wall_s=0.176161027 FRONTHASH boa n=238 h=1e581d1d6e0ede3c 
+5 | 8 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.115365456 search_wall_s=0.165481978 total_wall_s=0.280847434 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=833264 expanded=1183580 generated=2108512 pruned_cert=61148 checks=3545215 S1=104350 
+5 | 16 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.209959519 search_wall_s=0.155346200 total_wall_s=0.365305719 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=16 settled=1665316 expanded=978054 generated=1784374 pruned_cert=80929 checks=3738971 S1=104350 
+5 | 32 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.412148489 search_wall_s=0.176194723 total_wall_s=0.588343212 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=32 settled=3330550 expanded=932082 generated=1713365 pruned_cert=88581 checks=4677306 S1=104350 
+5 | 16 2 2 1 | 3 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.019624183 search_wall_s=0.157601159 total_wall_s=0.177225342 FRONTHASH cert n=238 h=1e581d1d6e0ede3c CERTSTATS K=16 beta=2.000 tau=3339200 switched=0 trees=0 settled=0 expanded=1887346 generated=3272043 pruned_cert=0 checks=0 S1=104350 
+6 | boa | 1 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.013420236 search_wall_s=0.004083847 total_wall_s=0.017504083 FRONTHASH boa n=61 h=c189e4fc38c0d514 
+6 | 8 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.062514024 search_wall_s=0.005509295 total_wall_s=0.068023319 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=433906 expanded=46879 generated=92710 pruned_cert=4595 checks=107476 S1=68062 
+6 | 16 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.111600320 search_wall_s=0.006307800 total_wall_s=0.117908120 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=16 settled=869013 expanded=46614 generated=92328 pruned_cert=4668 checks=122542 S1=68062 
+6 | 32 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.131814744 search_wall_s=0.006685495 total_wall_s=0.138500239 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=19 settled=1031187 expanded=46640 generated=92362 pruned_cert=4664 checks=122018 S1=68062 
+6 | 16 2 2 1 | 1 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.013419399 search_wall_s=0.004175300 total_wall_s=0.017594699 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=16 beta=2.000 tau=2178000 switched=0 trees=0 settled=0 expanded=60591 generated=112432 pruned_cert=0 checks=0 S1=68062 
+6 | boa | 2 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.013421765 search_wall_s=0.004064312 total_wall_s=0.017486077 FRONTHASH boa n=61 h=c189e4fc38c0d514 
+6 | 8 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.062693633 search_wall_s=0.005542645 total_wall_s=0.068236278 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=433906 expanded=46879 generated=92710 pruned_cert=4595 checks=107476 S1=68062 
+6 | 16 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.111968872 search_wall_s=0.006374994 total_wall_s=0.118343866 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=16 settled=869013 expanded=46614 generated=92328 pruned_cert=4668 checks=122542 S1=68062 
+6 | 32 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.131131532 search_wall_s=0.006580964 total_wall_s=0.137712496 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=19 settled=1031187 expanded=46640 generated=92362 pruned_cert=4664 checks=122018 S1=68062 
+6 | 16 2 2 1 | 2 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.013099699 search_wall_s=0.003985401 total_wall_s=0.017085100 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=16 beta=2.000 tau=2178000 switched=0 trees=0 settled=0 expanded=60591 generated=112432 pruned_cert=0 checks=0 S1=68062 
+6 | boa | 3 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.012787839 search_wall_s=0.003990666 total_wall_s=0.016778505 FRONTHASH boa n=61 h=c189e4fc38c0d514 
+6 | 8 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.062822243 search_wall_s=0.005595686 total_wall_s=0.068417929 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=433906 expanded=46879 generated=92710 pruned_cert=4595 checks=107476 S1=68062 
+6 | 16 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.112887206 search_wall_s=0.006426596 total_wall_s=0.119313802 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=16 settled=869013 expanded=46614 generated=92328 pruned_cert=4668 checks=122542 S1=68062 
+6 | 32 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.131147600 search_wall_s=0.006878170 total_wall_s=0.138025770 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=19 settled=1031187 expanded=46640 generated=92362 pruned_cert=4664 checks=122018 S1=68062 
+6 | 16 2 2 1 | 3 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.013204545 search_wall_s=0.004119692 total_wall_s=0.017324237 FRONTHASH cert n=61 h=c189e4fc38c0d514 CERTSTATS K=16 beta=2.000 tau=2178000 switched=0 trees=0 settled=0 expanded=60591 generated=112432 pruned_cert=0 checks=0 S1=68062 
+7 | boa | 1 | target unreachable 
+7 | 8 0 2 1 | 1 | target unreachable 
+7 | 16 0 2 1 | 1 | target unreachable 
+7 | 32 0 2 1 | 1 | target unreachable 
+7 | 16 2 2 1 | 1 | target unreachable 
+7 | boa | 2 | target unreachable 
+7 | 8 0 2 1 | 2 | target unreachable 
+7 | 16 0 2 1 | 2 | target unreachable 
+7 | 32 0 2 1 | 2 | target unreachable 
+7 | 16 2 2 1 | 2 | target unreachable 
+7 | boa | 3 | target unreachable 
+7 | 8 0 2 1 | 3 | target unreachable 
+7 | 16 0 2 1 | 3 | target unreachable 
+7 | 32 0 2 1 | 3 | target unreachable 
+7 | 16 2 2 1 | 3 | target unreachable 
+8 | boa | 1 | target unreachable 
+8 | 8 0 2 1 | 1 | target unreachable 
+8 | 16 0 2 1 | 1 | target unreachable 
+8 | 32 0 2 1 | 1 | target unreachable 
+8 | 16 2 2 1 | 1 | target unreachable 
+8 | boa | 2 | target unreachable 
+8 | 8 0 2 1 | 2 | target unreachable 
+8 | 16 0 2 1 | 2 | target unreachable 
+8 | 32 0 2 1 | 2 | target unreachable 
+8 | 16 2 2 1 | 2 | target unreachable 
+8 | boa | 3 | target unreachable 
+8 | 8 0 2 1 | 3 | target unreachable 
+8 | 16 0 2 1 | 3 | target unreachable 
+8 | 32 0 2 1 | 3 | target unreachable 
+8 | 16 2 2 1 | 3 | target unreachable 
+9 | boa | 1 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.009008207 search_wall_s=0.020723849 total_wall_s=0.029732056 FRONTHASH boa n=139 h=bf2769851ed8dd0e 
+9 | 8 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.053379592 search_wall_s=0.022952479 total_wall_s=0.076332071 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=398369 expanded=300905 generated=547536 pruned_cert=23661 checks=685252 S1=51166 
+9 | 16 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.097499821 search_wall_s=0.026342598 total_wall_s=0.123842419 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=16 settled=791500 expanded=303864 generated=551534 pruned_cert=26164 checks=798323 S1=51166 
+9 | 32 0 2 1 | 1 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.182627843 search_wall_s=0.032421181 total_wall_s=0.215049024 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=32 settled=1559845 expanded=303653 generated=550785 pruned_cert=26781 checks=900359 S1=51166 
+9 | 16 2 2 1 | 1 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.009364364 search_wall_s=0.020319739 total_wall_s=0.029684103 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=16 beta=2.000 tau=1637312 switched=0 trees=0 settled=0 expanded=430646 generated=738191 pruned_cert=0 checks=0 S1=51166 
+9 | boa | 2 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.009012653 search_wall_s=0.020162461 total_wall_s=0.029175114 FRONTHASH boa n=139 h=bf2769851ed8dd0e 
+9 | 8 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.053380198 search_wall_s=0.022633530 total_wall_s=0.076013728 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=398369 expanded=300905 generated=547536 pruned_cert=23661 checks=685252 S1=51166 
+9 | 16 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.096574390 search_wall_s=0.026171783 total_wall_s=0.122746173 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=16 settled=791500 expanded=303864 generated=551534 pruned_cert=26164 checks=798323 S1=51166 
+9 | 32 0 2 1 | 2 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.184258992 search_wall_s=0.033266884 total_wall_s=0.217525876 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=32 settled=1559845 expanded=303653 generated=550785 pruned_cert=26781 checks=900359 S1=51166 
+9 | 16 2 2 1 | 2 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.009245558 search_wall_s=0.020259807 total_wall_s=0.029505365 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=16 beta=2.000 tau=1637312 switched=0 trees=0 settled=0 expanded=430646 generated=738191 pruned_cert=0 checks=0 S1=51166 
+9 | boa | 3 | TIMING alg=BOA_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.009214324 search_wall_s=0.020078821 total_wall_s=0.029293145 FRONTHASH boa n=139 h=bf2769851ed8dd0e 
+9 | 8 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.053066983 search_wall_s=0.022409356 total_wall_s=0.075476339 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=8 beta=0.000 tau=0 switched=1 trees=8 settled=398369 expanded=300905 generated=547536 pruned_cert=23661 checks=685252 S1=51166 
+9 | 16 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.096887813 search_wall_s=0.025970841 total_wall_s=0.122858654 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=16 beta=0.000 tau=0 switched=1 trees=16 settled=791500 expanded=303864 generated=551534 pruned_cert=26164 checks=798323 S1=51166 
+9 | 32 0 2 1 | 3 | TIMING alg=CERT_enh+ clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.182292674 search_wall_s=0.033193353 total_wall_s=0.215486027 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=32 beta=0.000 tau=0 switched=1 trees=32 settled=1559845 expanded=303653 generated=550785 pruned_cert=26781 checks=900359 S1=51166 
+9 | 16 2 2 1 | 3 | TIMING alg=CERT_enh+_defer clock=CLOCK_MONOTONIC units=s scope=setup+search setup_wall_s=0.008892258 search_wall_s=0.020237163 total_wall_s=0.029129421 FRONTHASH cert n=139 h=bf2769851ed8dd0e CERTSTATS K=16 beta=2.000 tau=1637312 switched=0 trees=0 settled=0 expanded=430646 generated=738191 pruned_cert=0 checks=0 S1=51166 
+10 | boa | 1 | target unreachable 
+10 | 8 0 2 1 | 1 | target unreachable 
+10 | 16 0 2 1 | 1 | target unreachable 
+10 | 32 0 2 1 | 1 | target unreachable 
+10 | 16 2 2 1 | 1 | target unreachable 
+10 | boa | 2 | target unreachable 
+10 | 8 0 2 1 | 2 | target unreachable 
+10 | 16 0 2 1 | 2 | target unreachable 
+10 | 32 0 2 1 | 2 | target unreachable 
+10 | 16 2 2 1 | 2 | target unreachable 
+10 | boa | 3 | target unreachable 
+10 | 8 0 2 1 | 3 | target unreachable 
+10 | 16 0 2 1 | 3 | target unreachable 
+10 | 32 0 2 1 | 3 | target unreachable 
+10 | 16 2 2 1 | 3 | target unreachable 
+11 | boa | 1 | target unreachable 
+11 | 8 0 2 1 | 1 | target unreachable 
+11 | 16 0 2 1 | 1 | target unreachable 
+11 | 32 0 2 1 | 1 | target unreachable 
+11 | 16 2 2 1 | 1 | target unreachable 
+11 | boa | 2 | target unreachable 
+11 | 8 0 2 1 | 2 | target unreachable 
+11 | 16 0 2 1 | 2 | target unreachable 
+11 | 32 0 2 1 | 2 | target unreachable 
+11 | 16 2 2 1 | 2 | target unreachable 
+11 | boa | 3 | target unreachable 
+11 | 8 0 2 1 | 3 | target unreachable 
+11 | 16 0 2 1 | 3 | target unreachable 
+11 | 32 0 2 1 | 3 | target unreachable 
+11 | 16 2 2 1 | 3 | target unreachable 
+12 | boa | 1 | target unreachable 
+12 | 8 0 2 1 | 1 | target unreachable 
+12 | 16 0 2 1 | 1 | target unreachable 
+12 | 32 0 2 1 | 1 | target unreachable 
+12 | 16 2 2 1 | 1 | target unreachable 
+12 | boa | 2 | target unreachable 
+12 | 8 0 2 1 | 2 | target unreachable 
+12 | 16 0 2 1 | 2 | target unreachable 
+12 | 32 0 2 1 | 2 | target unreachable 
+12 | 16 2 2 1 | 2 | target unreachable 
+12 | boa | 3 | target unreachable 
+12 | 8 0 2 1 | 3 | target unreachable 
+12 | 16 0 2 1 | 3 | target unreachable 
+12 | 32 0 2 1 | 3 | target unreachable 
+12 | 16 2 2 1 | 3 | target unreachable 
+13 | boa | 1 | target unreachable 
+13 | 8 0 2 1 | 1 | target unreachable 
+13 | 16 0 2 1 | 1 | target unreachable 
+13 | 32 0 2 1 | 1 | target unreachable 
+13 | 16 2 2 1 | 1 | target unreachable 
+13 | boa | 2 | target unreachable 
+13 | 8 0 2 1 | 2 | target unreachable 
+13 | 16 0 2 1 | 2 | target unreachable 
+13 | 32 0 2 1 | 2 | target unreachable 
+13 | 16 2 2 1 | 2 | target unreachable 
+13 | boa | 3 | target unreachable 
+13 | 8 0 2 1 | 3 | target unreachable 
+13 | 16 0 2 1 | 3 | target unreachable 
+13 | 32 0 2 1 | 3 | target unreachable 
+13 | 16 2 2 1 | 3 | target unreachable 
+14 | boa | 1 | target unreachable 
+14 | 8 0 2 1 | 1 | target unreachable 
+14 | 16 0 2 1 | 1 | target unreachable 
+14 | 32 0 2 1 | 1 | target unreachable 
+14 | 16 2 2 1 | 1 | target unreachable 
+14 | boa | 2 | target unreachable 
+14 | 8 0 2 1 | 2 | target unreachable 
+14 | 16 0 2 1 | 2 | target unreachable 
+14 | 32 0 2 1 | 2 | target unreachable 
+14 | 16 2 2 1 | 2 | target unreachable 
+14 | boa | 3 | target unreachable 
+14 | 8 0 2 1 | 3 | target unreachable 
+14 | 16 0 2 1 | 3 | target unreachable 
+14 | 32 0 2 1 | 3 | target unreachable 
+14 | 16 2 2 1 | 3 | target unreachable 
