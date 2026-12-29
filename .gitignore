@@ -1,0 +1,8 @@
+certmos
+certmos-profile
+tests/test_hierarchy
+tests/test_enumeration
+rerun/
+data/benchmark/
+__pycache__/
+*.o

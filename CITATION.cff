@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Certified Two-Sided Bounding for Exact Bi-Objective Heuristic Search: code and data"
+license: MIT
+authors:
+  - name: "Rajeshwari B. S."
+  - family-names: Kumar
+    given-names: Anubhav
+  - family-names: Sulaiman
+    given-names: Mohammed
